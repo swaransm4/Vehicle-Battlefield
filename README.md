@@ -4,3 +4,6 @@
 
 This is a CAD model of multiple vehicles fighting in a battlefield. These vehicles consist of planes, vans, titanium ships, and helicopters. All of these vehicles have weapons on them except the ship as it was mainly made for defense. The area also has bombs and rocks and trees to simulate a real battlefield.
  I couldn't build the project as I don't have a 3d-printer and some of the designs cannot be built with simple materials like wood or cardboard.
+
+Demo Link:
+https://www.youtube.com/watch?v=WAvFxosCZAg
